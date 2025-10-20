@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import FooterBlock from "../components/FooterBlock";
 import Logo from "../components/Logo";
 export default function Home() {
@@ -7,9 +7,9 @@ export default function Home() {
       <Logo />
       <main>
         <header>
-          <h1>Memory Cards</h1>
+          <h1 class="heading">Memory Cards</h1>
           <p>Test your memory with this “Skip and Loafer” themed card game.</p>
-          <h2>How to play:</h2>
+          <h2 class="subheading">How to play:</h2>
           <p>
             Select as many characters as you can without selecting the same
             character twice.
@@ -17,7 +17,7 @@ export default function Home() {
         </header>
         <nav>
           <div>
-            <h1>Choose your difficulty</h1>
+            <h1 class="heading">Choose your difficulty</h1>
             <div className="btnGroup">
               <button className="btn">Easy</button>
               <button className="btn">Medium</button>
@@ -43,7 +43,7 @@ export default function Home() {
         </nav>
         <section>
           {/* More info */}
-          <h1>Learn About the Show</h1>
+          <h1 class="heading">Learn About the Show</h1>
           <div>
             <img src="" alt="Skip to loafer poster" />
             <div>
