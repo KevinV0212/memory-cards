@@ -1,8 +1,9 @@
 import React, { useEffect } from "react";
 import FooterBlock from "../components/FooterBlock";
 import Logo from "../components/Logo";
+import AnimeInfo from "../components/AnimeInfo";
+
 export default function Home({ anime }) {
-  console.log(anime);
   return (
     <>
       <Logo />
@@ -45,20 +46,7 @@ export default function Home({ anime }) {
         <section>
           {/* More info */}
           <h1 className="heading">Learn About the Show</h1>
-          <div>
-            <img src={null} alt="Skip to loafer poster" />
-            <div>
-              <h2>{anime.title}</h2>
-              <p>{anime.genres.join(",")}</p>
-              <a
-                href="https://myanimelist.net/anime/50416/Skip_to_Loafer"
-                target="_blank"
-              >
-                <img src={null} alt="my anime list logo" />
-                <p>{anime.score}</p>
-              </a>
-            </div>
-          </div>
+          <AnimeInfo anime={anime} />
           <iframe
             width="560"
             height="315"
