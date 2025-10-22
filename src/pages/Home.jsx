@@ -35,7 +35,7 @@ export default function Home({ anime, difficulty, changeDifficulty }) {
                 Hard
               </button>
             </div>
-            <Link to="play">
+            <Link to="/play">
               <button>Play</button>
             </Link>
           </div>
