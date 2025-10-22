@@ -7,6 +7,7 @@ import End from "./pages/End";
 
 function App() {
   const [anime, setAnime] = useState({ title: "Title", genres: [], score: 0 });
+  const [difficulty, setDifficulty] = useState("easy");
   const animeId = "50416";
 
   useEffect(() => {
@@ -35,12 +36,25 @@ function App() {
     fetchAnime();
   }, [animeId]);
 
+  function changeDifficulty(difficulty) {
+    setDifficulty(difficulty);
+  }
+
   return (
     <>
       <BrowserRouter>
         <Routes>
-          <Route index element={<Home anime={anime} />} />
-          <Route path="play" element={<Play />} />
+          <Route
+            index
+            element={
+              <Home
+                anime={anime}
+                difficulty={difficulty}
+                changeDifficulty={changeDifficulty}
+              />
+            }
+          />
+          <Route path="play" element={<Play difficulty={difficulty} />} />
           <Route path="end" element={<End anime={anime} />} />
         </Routes>
       </BrowserRouter>

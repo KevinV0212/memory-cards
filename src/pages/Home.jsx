@@ -2,8 +2,9 @@ import React, { useEffect } from "react";
 import FooterBlock from "../components/FooterBlock";
 import Logo from "../components/Logo";
 import AnimeInfo from "../components/AnimeInfo";
+import { Link } from "react-router";
 
-export default function Home({ anime }) {
+export default function Home({ anime, difficulty, changeDifficulty }) {
   return (
     <>
       <Logo />
@@ -21,10 +22,22 @@ export default function Home({ anime }) {
           <div>
             <h1 className="heading">Choose your difficulty</h1>
             <div className="btnGroup">
-              <button className="btn">Easy</button>
-              <button className="btn">Medium</button>
-              <button className="btn">Hard</button>
+              <button className="btn" onClick={() => changeDifficulty("easy")}>
+                Easy
+              </button>
+              <button
+                className="btn"
+                onClick={() => changeDifficulty("medium")}
+              >
+                Medium
+              </button>
+              <button className="btn" onClick={() => changeDifficulty("hard")}>
+                Hard
+              </button>
             </div>
+            <Link to="play">
+              <button>Play</button>
+            </Link>
           </div>
           <div>
             <p>
