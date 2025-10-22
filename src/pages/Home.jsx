@@ -62,8 +62,6 @@ export default function Home({ anime }) {
       <footer>
         <FooterBlock />
       </footer>
-      {/* Title Subtitle Instructions Difficulty select Socials code deisng Social
-      Learn About the show Poster Mal score (api) Video <Iframe></Iframe> */}
     </>
   );
 }

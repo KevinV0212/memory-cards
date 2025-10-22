@@ -1,6 +1,9 @@
-import { useEffect, useState } from "react";
 import "./App.css";
+import { useEffect, useState } from "react";
+import { BrowserRouter, Route, Routes } from "react-router";
 import Home from "./pages/Home";
+import Play from "./pages/Play";
+import End from "./pages/End";
 
 function App() {
   const [anime, setAnime] = useState({ title: "Title", genres: [], score: 0 });
@@ -31,9 +34,16 @@ function App() {
     };
     fetchAnime();
   }, [animeId]);
+
   return (
     <>
-      <Home anime={anime} />
+      <BrowserRouter>
+        <Routes>
+          <Route index element={<Home anime={anime} />} />
+          <Route path="play" element={<Play />} />
+          <Route path="end" element={<End anime={anime} />} />
+        </Routes>
+      </BrowserRouter>
     </>
   );
 }
