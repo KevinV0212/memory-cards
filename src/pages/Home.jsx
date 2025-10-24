@@ -1,8 +1,9 @@
 import React, { useEffect } from "react";
+import { Link } from "react-router";
+
 import FooterBlock from "../components/FooterBlock";
 import Logo from "../components/Logo";
 import AnimeInfo from "../components/AnimeInfo";
-import { Link } from "react-router";
 
 export default function Home({ anime, difficulty, changeDifficulty }) {
   return (

@@ -1,6 +1,7 @@
-import "./App.css";
 import { useEffect, useState } from "react";
 import { BrowserRouter, Route, Routes } from "react-router";
+
+import "./App.css";
 import Home from "./pages/Home";
 import Play from "./pages/Play";
 import End from "./pages/End";
@@ -8,6 +9,7 @@ import End from "./pages/End";
 function App() {
   const [anime, setAnime] = useState({ title: "Title", genres: [], score: 0 });
   const [difficulty, setDifficulty] = useState("easy");
+  const [hasWon, setHasWon] = useState(false);
   const animeId = "50416";
 
   useEffect(() => {
@@ -40,6 +42,9 @@ function App() {
     setDifficulty(difficulty);
   }
 
+  const triggerWin = () => setHasWon(true);
+  const triggerLose = () => setHasWon(false);
+
   return (
     <>
       <BrowserRouter>
@@ -54,8 +59,22 @@ function App() {
               />
             }
           />
-          <Route path="play" element={<Play difficulty={difficulty} />} />
-          <Route path="end" element={<End anime={anime} />} />
+          <Route
+            path="play"
+            element={
+              <Play
+                difficulty={difficulty}
+                triggerWin={triggerWin}
+                triggerLose={triggerLose}
+              />
+            }
+          />
+          <Route
+            path="end"
+            element={
+              <End anime={anime} difficulty={difficulty} hasWon={hasWon} />
+            }
+          />
         </Routes>
       </BrowserRouter>
     </>

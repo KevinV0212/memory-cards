@@ -1,16 +1,22 @@
 import { Link } from "react-router";
+
 import Logo from "../components/Logo";
 import AnimeInfo from "../components/AnimeInfo";
 import FooterBlock from "../components/FooterBlock";
 
-export default function End({ anime }) {
+export default function End({ anime, difficulty, hasWon }) {
+  const endMessage = `You ${
+    hasWon ? "cleared" : "were so close to clearing"
+  } ${difficulty} mode. I hope you had a good time.`;
+  const playBtnText = `${hasWon ? "Play" : "Try"} Again?`;
+
   return (
     <>
       <Logo />
       <main>
         <header>
           <h1 className="heading">Thanks for playing</h1>
-          <p>I hope you had a good time</p>
+          <p>{endMessage}</p>
         </header>
         <nav>
           <div>
@@ -30,7 +36,7 @@ export default function End({ anime }) {
             </ul>
           </div>
           <Link to="/play">
-            <button>Play Again?</button>
+            <button>{playBtnText}</button>
           </Link>
           <Link to="/">
             <button>Return to Main Menu</button>
