@@ -1,7 +1,6 @@
 import React, { useEffect } from "react";
 import { Link } from "react-router";
 
-import "../App.css";
 import FooterBlock from "../components/FooterBlock";
 import Logo from "../components/Logo";
 import AnimeInfo from "../components/AnimeInfo";
