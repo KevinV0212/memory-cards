@@ -9,17 +9,16 @@
 /*Currently the project is small so the component stylings will go here*/
 
 /* Number indicates number of rows/cols */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+.board-wrapper {
+  display: flex;
+  place-items: center;
+
+  max-width: 1200px;
+  padding: 20px;
 }
-@media (min-width: 640px) {
-  .card-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-@media (min-width: 1000px) {
-  .card-grid {
-    grid-template-columns: repeat(5, 1fr);
-  }
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }

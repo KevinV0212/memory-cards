@@ -44,6 +44,12 @@ body {
   min-height: 100vh;
 }
 
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .title {
   font-family: "ComingSoon", sans-serif;
   font-size: 3rem;

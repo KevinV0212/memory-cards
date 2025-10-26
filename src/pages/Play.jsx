@@ -16,10 +16,12 @@ export default function Play({
       </header>
       <main>
         Play Page: {difficulty}
-        <div className="card-grid">
-          {usedChars.map((character) => (
-            <CharacterCard character={character} key={character.id} />
-          ))}
+        <div className="board-wrapper">
+          <div className="board">
+            {usedChars.map((character) => (
+              <CharacterCard character={character} key={character.id} />
+            ))}
+          </div>
         </div>
       </main>
       <footer>
