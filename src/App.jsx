@@ -17,10 +17,11 @@ function App() {
   const [charList, setCharList] = useState([]);
   const [difficulty, setDifficulty] = useState("easy");
   const [hasWon, setHasWon] = useState(false);
-  const animeId = "50416";
 
+  const animeId = "50416";
   const numChars = Math.min(charList.length, diffToNumChars[difficulty]);
   const usedChars = charList.slice(0, numChars);
+
   // sync with anime data
   useEffect(() => {
     const fetchAnime = async () => {
@@ -44,7 +45,6 @@ function App() {
         console.error(error.message);
       }
     };
-
     fetchAnime();
   }, [animeId]);
 
@@ -76,6 +76,7 @@ function App() {
           };
         });
         charInfoList.sort((a, b) => b.numFavorites - a.numFavorites);
+
         setCharList([...charInfoList]);
       } catch (error) {
         console.error(error.message);
@@ -88,9 +89,6 @@ function App() {
   function changeDifficulty(difficulty) {
     setDifficulty(difficulty);
   }
-
-  const triggerWin = () => setHasWon(true);
-  const triggerLose = () => setHasWon(false);
 
   return (
     <>
@@ -112,8 +110,7 @@ function App() {
               <Play
                 difficulty={difficulty}
                 usedChars={usedChars}
-                triggerWin={triggerWin}
-                triggerLose={triggerLose}
+                setHasWon={(hasWon) => setHasWon(hasWon)}
               />
             }
           />
