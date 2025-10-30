@@ -1,0 +1,24 @@
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/*Currently the project is small so the component stylings will go here*/
+
+/* Number indicates number of rows/cols */
+.board-wrapper {
+  display: flex;
+  place-items: center;
+
+  max-width: 1200px;
+  padding: 20px;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}

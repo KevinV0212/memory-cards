@@ -1,0 +1,108 @@
+:root {
+  line-height: 1.5;
+  font-size: 16px;
+  font-family: "KiteOne", sans-serif;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #35393b;
+  background: linear-gradient(-60deg, #bae5b8 50%, #afdef8 50%);
+  background-size: 100% 100%;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+@font-face {
+  font-family: "ComingSoon";
+  src: url("./assets/Fonts/ComingSoon-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "KiteOne";
+  src: url("./assets/Fonts/KiteOne-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-family: "ComingSoon", sans-serif;
+  font-size: 3rem;
+}
+
+.heading {
+  font-family: "ComingSoon", sans-serif;
+  font-size: 1.5rem;
+}
+
+.subheading {
+  font-family: "ComingSoon", sans-serif;
+  font-size: 1.25rem;
+}
+
+.body {
+  font-family: "KiteOne", sans-serif;
+  font-size: 1rem;
+}
+
+.small {
+  font-family: "KiteOne", sans-serif;
+  font-size: 0.8rem;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
